@@ -9,3 +9,5 @@
 `tsc` - transpile TS to JS
 
 `node dist/for-loop.js` - run JS file to print 1-20 in browser & console
+
+`npm i express` - install express to run our web app
