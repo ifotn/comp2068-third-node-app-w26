@@ -1,0 +1,11 @@
+# COMP2068 Lesson 3 
+
+## NPM Commands
+
+`npm init -y` - initialize npm
+
+`npm i typescript ts-node` - install TypeScript for our codebase
+
+`tsc` - transpile TS to JS
+
+`node dist/for-loop.js` - run JS file to print 1-20 in browser & console
